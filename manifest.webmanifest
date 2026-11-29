@@ -1,0 +1,18 @@
+{
+  "name": "قاموس كرة القدم — من الصفر",
+  "short_name": "المصطلحات",
+  "description": "826 مصطلح كرة قدم وتدريب: المعنى بالعربي، النطق بحروف عربي، ومثال بالإنجليزي بترجمته ونطقه.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef4f1",
+  "theme_color": "#1b4d47",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
