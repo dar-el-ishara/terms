@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="theme-color" content="#1b4d47" />
+<meta name="theme-color" content="#e3e1ef" />
 <title>قاموس كرة القدم — من الصفر</title>
 <link rel="manifest" href="./manifest.webmanifest" />
 <link rel="icon" href="./icons/icon-192.png" />
 <link rel="apple-touch-icon" href="./icons/icon-192.png" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
-<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <meta name="apple-mobile-web-app-title" content="المصطلحات" />
 <style>
 :root{--teal:#1b4d47;--teal-2:#2a6a62;--teal-soft:#e3efeb;--mint:#eef4f1;--card:#ffffff;
@@ -91,6 +91,138 @@ button,input{font-family:inherit}
 .foot-name{margin:0;font-size:13px;font-weight:800;color:var(--teal)}
 .foot-phone{margin:3px 0 0;font-size:12px;color:var(--ink-2)}
 .foot-note{margin:8px 0 0;font-size:11px;line-height:1.7;color:var(--ink-3)}
+</style>
+<style id="light-skin">
+/* ============================================================
+   قاموس كرة القدم — soft lavender-grey light skin.
+   Light tinted surfaces, deep plum-ink text, gold accents.
+   No white surfaces.
+   ============================================================ */
+
+html, body { background: #e3e1ef; }
+
+:root {
+    --teal: #2a2542;
+    --teal-2: #6d5fa8;
+    --teal-soft: #dcd8ee;
+    --mint: #e3e1ef;
+    --card: #f1effa;
+    --ink: #332d4d;
+    --ink-2: #544c72;
+    --ink-3: #665d84;
+    --line: #c9c4e0;
+    --amber: #8f6a14;
+    --amber-soft: #f2e8cc;
+}
+
+body { color: #332d4d; }
+
+/* ---------- gate ---------- */
+.gate { background: radial-gradient(120% 90% at 50% 0%, #d8d3ec 0%, #e3e1ef 45%, #efedf8 100%); }
+.gate-card {
+    background: #f1effa;
+    border: 1px solid #c9c4e0;
+    box-shadow: 0 24px 48px -30px rgba(40, 32, 70, 0.45);
+}
+.gate-brand { background: #dcd8ee; box-shadow: 0 10px 22px -16px rgba(40, 32, 70, 0.45); }
+.gate-brand img { background: transparent; }
+.gate-mark { color: #2a2542; }
+.gate-title { color: #2a2542; }
+.gate-sub { color: #544c72; }
+.gate-dot { background: #c9c4e0; }
+.gate-dot.is-on { background: #8f6a14; }
+.gate-dots.is-err .gate-dot { background: #b8543c; }
+.gate-msg { color: #544c72; }
+.gate-msg.is-err { color: #9c3a22; }
+.gate-key {
+    background: #e8e5f6;
+    border: 1px solid #c9c4e0;
+    color: #2a2542;
+    box-shadow: 0 1px 2px rgba(40, 32, 70, 0.10);
+}
+.gate-key:active { background: #dcd8ee; border-color: #8f6a14; }
+.gate-key-alt { background: #dcd8ee; color: #6d5fa8; }
+
+/* ---------- app shell ---------- */
+.app { background: #e3e1ef; color: #332d4d; }
+
+.topbar {
+    background: linear-gradient(135deg, #d8d3ec 0%, #efedf8 100%);
+    border-bottom: 1px solid #c9c4e0;
+    border-top: 3px solid #8f6a14;
+    box-shadow: 0 10px 26px -22px rgba(40, 32, 70, 0.45);
+}
+.brand-mark {
+    background: #f1effa;
+    color: #2a2542;
+    border: 1px solid #c9c4e0;
+    box-shadow: 0 6px 14px -8px rgba(40, 32, 70, 0.4);
+}
+.brand-name { color: #2a2542; }
+.brand-sub { color: #544c72; }
+.brand-tag { background: #f2e8cc; border: 1px solid #d6c293; color: #734f0d; }
+
+/* ---------- hero ---------- */
+.pill { background: #f2e8cc; border: 1px solid #d6c293; color: #734f0d; }
+.hero-title { color: #2a2542; }
+.hero-en { color: #665d84; }
+.hero-sub { color: #332d4d; }
+
+.stats li {
+    background: #f1effa;
+    border: 1px solid #c9c4e0;
+    box-shadow: none;
+}
+.stats b { color: #734f0d; }
+.stats span { color: #544c72; }
+
+/* ---------- search + chips ---------- */
+.searchwrap { background: linear-gradient(#e3e1ef, rgba(227, 225, 239, 0.94)); }
+.searchbox {
+    background: #f1effa;
+    border: 1px solid #c9c4e0;
+    box-shadow: none;
+}
+.searchbox input { color: #2a2542; }
+.searchbox input::placeholder { color: #665d84; }
+.search-clear { background: #dcd8ee; color: #6d5fa8; }
+
+.chip { background: #f1effa; border: 1px solid #c9c4e0; color: #544c72; }
+.chip.on { background: #e0dcf2; border-color: #8f6a14; color: #734f0d; }
+.count { color: #665d84; }
+
+/* ---------- sections + cards ---------- */
+.sec-title { color: #2a2542; }
+.sec-count { background: #dcd8ee; color: #6d5fa8; }
+
+.card {
+    background: #f1effa;
+    border: 1px solid #c9c4e0;
+    box-shadow: none;
+}
+.term { color: #2a2542; }
+
+.star { background: #f2e8cc; color: #8f6a14; }
+.star.on { background: #8f6a14; color: #f7f0dd; }
+
+.pron { background: #e0dcf2; color: #544c72; }
+.mean { color: #332d4d; }
+
+.ex { border-top: 1px dashed #c9c4e0; }
+.ex-en { color: #6d5fa8; }
+.ex-pr { color: #665d84; }
+.ex-ar { color: #332d4d; }
+.lbl { color: #665d84; }
+
+.more { background: #f1effa; border: 1px solid #c9c4e0; color: #2a2542; }
+.empty { color: #544c72; }
+
+/* ---------- footer ---------- */
+.foot { border-top: 1px solid #c9c4e0; }
+.foot-name { color: #2a2542; }
+.foot-phone { color: #734f0d; }
+.foot-note { color: #665d84; }
+
 </style>
 </head>
 <body>
