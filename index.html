@@ -223,6 +223,11 @@ body { color: #332d4d; }
 .foot-phone { color: #734f0d; }
 .foot-note { color: #665d84; }
 
+
+/* academy logo */
+.gate-brand{width:150px!important;height:150px!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;overflow:visible!important}
+.gate-brand img{background:transparent!important;object-fit:contain}
+.brand-logo{flex:none;width:44px;height:44px;object-fit:contain;background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important}
 </style>
 </head>
 <body>
@@ -243,7 +248,7 @@ const DATA = [{"t":"مصطلحات التدريب (Training)","terms":[{"e":"Ses
     wrap.className = "gate"; wrap.dir = "rtl";
     wrap.innerHTML =
       '<div class="gate-card">' +
-        '<div class="gate-brand"><img src="./icons/icon-192.png" alt="قاموس كرة القدم"></div>' +
+        '<div class="gate-brand"><img src="./icons/logo.png" alt="دار الإشارة"></div>' +
         '<h1 class="gate-title">قاموس كرة القدم</h1>' +
         '<p class="gate-sub">' + DATA.reduce(function (a, s) { return a + s.terms.length; }, 0) + ' مصطلح في 25 قسم</p>' +
         '<div class="gate-dots"><span class="gate-dot"></span><span class="gate-dot"></span><span class="gate-dot"></span><span class="gate-dot"></span><span class="gate-dot"></span><span class="gate-dot"></span></div>' +
@@ -306,7 +311,7 @@ const DATA = [{"t":"مصطلحات التدريب (Training)","terms":[{"e":"Ses
     app.innerHTML =
       '<header class="topbar">' +
         '<div class="brand">' +
-          '<div class="brand-mark">ق</div>' +
+          '<img class="brand-logo" src="./icons/logo.png" alt="" width="44" height="44">' +
           '<div class="brand-text"><span class="brand-name">قاموس كرة القدم</span><span class="brand-sub">Football Terms from Zero</span></div>' +
         '</div>' +
         '<span class="brand-tag">' + total + ' مصطلح</span>' +
